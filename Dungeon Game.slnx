@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Dungeon Game/Dungeon Game.vcxproj" Id="59bb92db-1231-4cce-ba53-3d6f325c7030" />
+</Solution>
